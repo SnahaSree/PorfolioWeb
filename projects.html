@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects | Snaha</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="/images/sna.jpg">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Snaha's<span>Portfolio</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cv.html">CV</a></li>
+    </ul>
+    <div class="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="projects-hero">
+      <div class="container">
+        <h1 class="slide-up">My <span>Projects</span></h1>
+        <p class="slide-up" style="animation-delay: 0.2s">A showcase of my best work and creative solutions</p>
+      </div>
+    </section>
+
+    <section class="projects-filter">
+      <div class="container">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web/Game Development</button>
+          <button class="filter-btn" data-filter="design">UI/UX Design</button>
+          <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-grid">
+      <div class="container">
+        <div class="grid">
+          <div class="project-item web" id="project1">
+            <div class="project-image">
+              <img src="images/sree1.jpg" alt="E-Commerce Platform">
+              <div class="project-links">
+                <a href="https://github.com/SnahaSree/snake-project.git" class="link-btn"><i class="fas fa-link"></i></a>
+                <a href="#" class="link-btn"><i class="fas fa-search"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Snake Game project</h3>
+              <p>Game Development</p>
+            </div>
+            <div class="project-details">
+              <h3>Snake Game Project</h3>
+              <p>A full-featured Game implementing with C++ and SDL2.</p>
+              <ul class="tech-list">
+                <li>C++</li>
+                <li>SDL2</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="project-item design" id="project2">
+            <div class="project-image">
+              <img src="images/de1.png" alt="SHROMIK app Template">
+              <div class="project-links">
+                <a href="https://www.figma.com/design/u7FRZhD0e8tnCv47wAukaK/Untitled?node-id=0-1&t=YIJdxz7bnYGIKXP9-1" class="link-btn"><i class="fas fa-link"></i></a>
+                <a href="#" class="link-btn"><i class="fas fa-search"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>SHROMIK app Template</h3>
+              <p>UI/UX Design</p>
+            </div>
+            <div class="project-details">
+              <h3>SHROMIK Template</h3>
+              <p>A app template for tech-sevy users of SHROMIK app</p>
+              <ul class="tech-list">
+                <li>Figma</li>
+              </ul>
+              <a href="https://www.figma.com/proto/u7FRZhD0e8tnCv47wAukaK/Untitled?node-id=1-11&starting-point-node-id=1%3A11&t=u5HlPCKRaWz4jWuC-1" class="btn btn-primary">View Design</a>
+            </div>
+          </div>
+
+          <div class="project-item mobile" id="project3">
+            <div class="project-image">
+              <img src="images/app1.jpg" alt="K-POP community App">
+              <div class="project-links">
+                <a href="https://github.com/SnahaSree/WeMeet.git" class="link-btn"><i class="fas fa-link"></i></a>
+                <a href="#" class="link-btn"><i class="fas fa-search"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Wemeet -- K-POP community App</h3>
+              <p>Mobile App</p>
+            </div>
+            <div class="project-details">
+              <h3>Wemeet -- K-POP community App</h3>
+              <p>A app where  user can post, chat and create events.</p>
+              <ul class="tech-list">
+                <li>Flutter</li>
+                <li>Firebase</li>
+                
+              </ul>
+              
+            </div>
+          </div>
+
+          <div class="project-item web" id="project4">
+            <div class="project-image">
+              <img src="images/web.png" alt="SHROMIK Website">
+              <div class="project-links">
+                <a href="https://github.com/SnahaSree/Shromik_web.git" class="link-btn"><i class="fas fa-link"></i></a>
+                <a href="#" class="link-btn"><i class="fas fa-search"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>SHROMIK Website</h3>
+              <p>Web Development</p>
+            </div>
+            <div class="project-details">
+              <h3>SHROMIK Website</h3>
+              <p>A solution for tech-sevy user - both workers and contructors</p>
+              <ul class="tech-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <a href="https://shromikbd.netlify.app/" class="btn btn-primary">Visit Website</a>
+            </div>
+          </div>
+
+          <div class="project-item design" id="project5">
+            <div class="project-image">
+              <img src="images/de2.png" alt="SHROMIK USSD Template">
+              <div class="project-links">
+                <a href="https://www.figma.com/design/hH6gSt4M8oE0NcQj7Yku1t/Untitled?t=YIJdxz7bnYGIKXP9-1" class="link-btn"><i class="fas fa-link"></i></a>
+                <a href="#" class="link-btn"><i class="fas fa-search"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>SHROMIK USSD Template</h3>
+              <p>UI/UX Design</p>
+            </div>
+            <div class="project-details">
+              <h3>SHROMIK USSD Template</h3>
+              <p>A USSD template for non tech-sevy users of SHROMIK app</p>
+              <ul class="tech-list">
+                <li>Figma</li>
+        
+              </ul>
+              <a href="https://www.figma.com/proto/hH6gSt4M8oE0NcQj7Yku1t/Untitled?t=RFLemkhpZOddfFWD-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&node-id=1-20&starting-point-node-id=1%3A20" class="btn btn-primary">View design</a>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <h3>Let's Connect</h3>
+      <p>Feel free to reach out for collaborations or just a friendly hello</p>
+      <div class="social-links">
+        <a href="https://x.com/SnahaSree75728?s=09"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/in/snaha-das-bonosree-517b17359?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/SnahaSree"><i class="fab fa-github"></i></a>
+        <a href="https://www.facebook.com/snaha.das.bonosree12"><i class="fab fa-facebook"></i></a>
+        
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; <span id="year"></span> Snaha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="project-modal">
+    <div class="modal-content">
+      <button class="modal-close"><i class="fas fa-times"></i></button>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>
